@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Toolbox.Tests</RootNamespace>
+    <AssemblyName>Toolbox.Tests</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Toolbox.Core\Toolbox.Core.csproj" />
+    <ProjectReference Include="..\..\src\Toolbox.Autoclicker\Toolbox.Autoclicker.csproj" />
+    <ProjectReference Include="..\..\src\Toolbox.SpotifyManager\Toolbox.SpotifyManager.csproj" />
+    <ProjectReference Include="..\..\src\Toolbox.TodoList\Toolbox.TodoList.csproj" />
+    <ProjectReference Include="..\..\src\Toolbox.YouTubeDownloader\Toolbox.YouTubeDownloader.csproj" />
+  </ItemGroup>
+
+</Project>
